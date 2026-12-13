@@ -1,9 +1,9 @@
 class Keploy < Formula
   desc "API testing toolkit that records real traffic as tests and mocks"
   homepage "https://keploy.io"
-  version "3.13.0"
+  version "3.13.1"
   url "https://keploy.io/ent/dl/#{version}/enterprise_darwin_arm64.gz"
-  sha256 "4b48460aa24c314c89b183fece9335b1b04a2e30193c806177c5db0001fc3cad"
+  sha256 "831d4b0c492e1de46cc914d2d7cb4f981eb3cebd0499b12a16a12b72541a5d04"
   license :cannot_represent
 
   depends_on :macos
